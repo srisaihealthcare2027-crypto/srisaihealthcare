@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-label="Sri Sai Healthcare logo">
+  <circle cx="60" cy="11" r="8" fill="#E5191C"/>
+  <g fill="none" stroke-linecap="round" stroke-width="11">
+    <path d="M12 84 A48 48 0 0 1 108 84" stroke="#F5B80F"/>
+    <path d="M27 84 A33 33 0 0 1 93 84" stroke="#12A08A"/>
+    <path d="M42 84 A18 18 0 0 1 78 84" stroke="#F26B4F"/>
+  </g>
+  <circle cx="60" cy="80" r="7.5" fill="#1645A8"/>
+</svg>
