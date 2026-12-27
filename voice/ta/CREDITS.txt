@@ -1,0 +1,8 @@
+The recorded Tamil sentences in this folder were made by computer voices, free for clinic use:
+
+rasa/          Piper voice "ta_IN-rasa_female-medium" by tinisoft, trained on the Rasa speech dataset by AI4Bharat.
+               Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+               Source: https://huggingface.co/tinisoft/piper-ta_IN-rasa_female-medium
+               Changes: sentences synthesised, silence trimmed, loudness evened.
+female/ male/  AI4Bharat Indic-TTS, Tamil. Copyright (c) 2023 AI4Bharat. Licence: MIT.
+               Source: https://github.com/AI4Bharat/Indic-TTS
